@@ -1,0 +1,5 @@
+company,ticker,financial_year,statement_basis,currency,unit,revenue,ebitda,profit_after_tax,operating_cash_flow,capital_expenditure,cash,borrowings
+Aster Components Limited,ASTER-DEMO,FY2024,consolidated,INR,crore,1050,147,71,115,72,75,215
+Aster Components Limited,ASTER-DEMO,FY2025,consolidated,INR,crore,1260,189,94,142,98,110,240
+Sundial Paints Limited,SUNDIAL-DEMO,FY2024,consolidated,INR,crore,800,112,54,78,33,72,62
+Sundial Paints Limited,SUNDIAL-DEMO,FY2025,consolidated,INR,crore,880,132,65,97,39,88,55

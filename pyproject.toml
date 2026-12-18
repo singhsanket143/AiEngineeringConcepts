@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "chonkie[code,gemini,genie,neural,openai,semantic,st,tokenizers]==1.5.0",
     "faiss-cpu>=1.15.1",
     "fastmcp>=3.4.7",
     "flask>=3.1.3",
@@ -28,4 +29,5 @@ dependencies = [
     "scipy>=1.18.1",
     "sentence-transformers>=6.1.0",
     "streamlit>=1.61.1",
+    "tree-sitter-language-pack<2",
 ]
